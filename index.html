@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claw Machine Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>Claw Machine!</h1>
+
+    <div class="machine-area">
+      <!-- Game canvas -->
+      <canvas id="game" width="380" height="460"></canvas>
+
+      <!-- Controls are now inside the machine area -->
+      <div class="controls">
+        <button id="btnLeft" class="ctrl">◀ Hold</button>
+        <button id="btnDrop" class="ctrl primary">Grab ⬇</button>
+        <button id="btnRight" class="ctrl">Hold ▶</button>
+      </div>
+
+      <!-- Prize panel -->
+      <div class="prize-panel">
+        <div class="prize-title">YOUR PRIZE!!!</div>
+        <div id="prizeBox" class="prize-box">
+          <span class="prize-empty">—keep trying—</span>
+          <img id="prizeImg" alt="prize" />
+        </div>
+         <button class="reset-btn" id="btnReset">
+           🎮 RESET GAME
+         </button>
+      </div>
+      
+    </div>
+
+    <p class="hint">
+      Tip: Hold the arrow buttons (or press ⬅ / ➡) to move. 
+      Press Space/Enter or Grab to drop the claw.
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
